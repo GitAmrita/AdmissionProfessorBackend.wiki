@@ -1,4 +1,12 @@
-Decisions on choosing platforms.
+Decisions on choosing platforms for RESTful API as the backend service.
+
+We have tons of options out there. We narrowed down to Django and Node.js and finally chose Django.    
+Reasoning :  
+ Django is built using python I found it more readable, maintainable, flexible and robust.  
+ Node.js which is built using javascript is CPU intensive and as load increases it starts to deliver poor performance.   
+ Also I am familiar with Django and the thought of Javascript freaks me out!    
+https://www.quora.com/Which-framework-should-I-learn-Django-or-Node-js-Why    
+
 1. Django running on Google Clouds   
 Google Cloud supports two kinds of environments   
  1. App Engine  : App Engine is a Platform-as-a-Service. It means that you simply deploy your code, and the platform does everything else for you. For example, if you app becomes very successful, App Engine will automatically create more instances to handle the increased volume.         
