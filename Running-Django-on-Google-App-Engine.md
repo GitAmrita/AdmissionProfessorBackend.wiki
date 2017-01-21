@@ -9,7 +9,7 @@ Google Cloud SDK Installation. `https://cloud.google.com/sdk/docs/`
 Run app on gcloud. `https://cloud.google.com/python/django/appengine#download_app`
 
 Login Credentials for MySQL
-user:`root` password:`ap@people123`
+instance: `admprofessor-instance`user:`root` password:`ap@people123`
 
 
 
