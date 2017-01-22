@@ -89,7 +89,7 @@ user:`admin` password:`su@people123` email:`admprof7@gmail.com`
 Log on to admin site    
 `http://localhost:8000/admin/`
 
-### Deploy the to the app engine standard environment      
+### Deploy the app to the app engine standard environment      
 Gather all the static content into one folder. Make sure settings.py has the following setup       
 `STATIC_ROOT = 'static'`
 `STATIC_URL = '/static/'`      
